@@ -1,0 +1,16 @@
+#第三组第六周周记
+## 本周完成的任务：
+* 小组成员安装配置好编程环境
+* 进行第一次小组讨论，确定大致人员分工
+* 完成项目管理计划
+* 组长完成周记更新
+## 本周遇到的问题：
+* 安装Android studio时虚拟机显示不出来
+## 解决方法：
+* 安装教程参考：https://zhuanlan.zhihu.com/p/80051318
+* 添加环境变量 https://blog.csdn.net/Rgemmm/article/details/114680593?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-1&spm=1001.2101.3001.4242
+## 下周计划完成的任务：
+* 完成需求分析
+* 制作app原型图
+* 组长更新周记
+
