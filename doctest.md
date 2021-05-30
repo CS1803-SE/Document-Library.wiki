@@ -11,7 +11,7 @@
   - [3.3讲解审核](#33讲解审核)
   - [3.4数据管理](#34数据管理)
   - [3.5数据库备份和恢复](#35数据库备份和恢复)
-  - [4.测试评估](#4测试评估)
+- [4.测试评估](#4测试评估)
 
 <!-- /TOC -->
 # 1.引言
@@ -134,7 +134,7 @@ Web服务器选用Apache
 ![avatar](http://m.qpic.cn/psc?/V54BUAbS1L5l5C3cWE180H8yAN3cZNSD/TmEUgtj9EK6.7V8ajmQrEEYku4UXq4x1b.pcYvuCE1YML*kHSFyDq3Np3Dp4fh1SnOt0ccI*Hko*4sSZreXUpNHNEUeEkMaHpPBlyToXhNE!/b&bo=gAepAwAAAAADFx8!&rf=viewer_4)            
 偏差：无            
 测试结果：在网络良好的情况下，数据库中修改了最新的备份信息，服务器端不再存在已经删除的sql文件           
-## 4.测试评估
+# 4.测试评估
 需求分析中的基本功能全部实现，但是对于用户的一些隐含的要求（如搜索功能等）未能完成，在管理大量数据时未免有些不便。受时间限制，工作也只能到此为止，但是开发过程中的问题是我们一定要牢牢记住的。
 
 
