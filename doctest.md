@@ -1,3 +1,19 @@
+<!-- TOC -->
+
+- [1.引言](#1引言)
+  - [1.1编写目的](#11编写目的)
+  - [1.2背景](#12背景)
+- [2.测试概要](#2测试概要)
+  - [2.1测试环境与配置](#21测试环境与配置)
+- [3.系统测试详情](#3系统测试详情)
+  - [3.1登录及注销](#31登录及注销)
+  - [3.2用户管理](#32用户管理)
+  - [3.3讲解审核](#33讲解审核)
+  - [3.4数据管理](#34数据管理)
+  - [3.5数据库备份和恢复](#35数据库备份和恢复)
+  - [4.测试评估](#4测试评估)
+
+<!-- /TOC -->
 # 1.引言
 ## 1.1编写目的
 本测试报告为博物馆平台后台管理子系统的测试报告，目的在于总结测试阶段的测试以及分析测试结果，描述系统是否符合需求。预期参考人员包括用户、测试人员、开发人员、项目管理者。          
@@ -16,8 +32,8 @@
 **应用部署：**          
 Web服务器选用Apache      
 数据库选用mysql5.7.34   
-## 3.系统测试详情
-### 3.1登录及注销
+# 3.系统测试详情
+## 3.1登录及注销
 **登录：**
 ![avatar](http://m.qpic.cn/psc?/V54BUAbS1L5l5C3cWE180H8yAN3cZNSD/TmEUgtj9EK6.7V8ajmQrEMB3JC5kbHnb9kdijM.mRIJIj*Wbj3MrM0KkjhL0mCnVEpgpWnUJ*axgaRBcwviXjQ*IKY1LMDqmafez48qc9wA!/b&bo=gAepAwAAAAADV18!&rf=viewer_4)        
 打开项目网址，输入管理员信息                
@@ -28,7 +44,7 @@ Web服务器选用Apache
 点击右上角注销按钮      
 偏差：无            
 测试结果：返回登录界面，且无法通过回退等操作进入主页        
-### 3.2用户管理
+## 3.2用户管理
 **添加用户：**   
 点击添加用户，进入添加用户界面；      
 输入新用户信息，点击添加；      
@@ -52,7 +68,7 @@ Web服务器选用Apache
 ![avatar](http://m.qpic.cn/psc?/V54BUAbS1L5l5C3cWE180H8yAN3cZNSD/TmEUgtj9EK6.7V8ajmQrEAwfQ5bhhln17rwLzeKbtsKhX1Tv5YuRPip.Le.RhTC6u55*0FgUAc7waOw2HgWYcondn4M5YLZmQfNGY.vNlbw!/b&bo=gAepAwAAAAADFx8!&rf=viewer_4)                
 偏差：无                
 测试结果：在网络良好的情况下，数据库中能够实现同步的添加、删除操作，并能够显示出最新的管理员日志信息        
-### 3.3讲解审核
+## 3.3讲解审核
 **审核视频：**        
 点击未审核，会显示所有待审核的讲解记录；                
 点击视频链接可以观看用户提交的视频；                
@@ -62,7 +78,7 @@ Web服务器选用Apache
 ![avatar](http://m.qpic.cn/psc?/V54BUAbS1L5l5C3cWE180H8yAN3cZNSD/TmEUgtj9EK6.7V8ajmQrEKfIfpQmSkBOtW2iZkHg342qbzwjJoCFj1D0p69AWtzJ0I89VNmrncaLm7nr9pUbjpaY*FlCegEyXNFRVTpqW.o!/b&bo=gAepAwAAAAADFx8!&rf=viewer_4)                
 偏差：无                
 测试结果：在网络良好的情况下，数据库中能够实现同步的修改、删除操作，并能够显示出最新的的未审核和已审核信息                    
-### 3.4数据管理     
+## 3.4数据管理     
 **博物馆信息管理：**   
 点击博物馆，会显示所有的博物馆信息；        
 点击介绍链接可观看博物馆的介绍视频；       
@@ -100,7 +116,7 @@ Web服务器选用Apache
 ![avatar](http://m.qpic.cn/psc?/V54BUAbS1L5l5C3cWE180H8yAN3cZNSD/TmEUgtj9EK6.7V8ajmQrEFZhUk6p2T9L3VuUJ6jPzAYYTYwppowZ..c549X7P4BuOyi31NykL.sr2FT0FXf5SMRv.4ePiU.4eSQfn88EB*g!/b&bo=gAepAwAAAAADJy8!&rf=viewer_4)           
 偏差：无            
 测试结果：在网络良好的情况下，数据库中能够实现同步的修改、删除操作，并能够显示出最新的的新闻信息        
-### 3.5数据库备份和恢复
+## 3.5数据库备份和恢复
 **数据库备份：**        
 点击数据库备份显示所有可备份的表；   
 ![avatar](http://m.qpic.cn/psc?/V54BUAbS1L5l5C3cWE180H8yAN3cZNSD/TmEUgtj9EK6.7V8ajmQrEAcWm7Ky4bo3mVVvmlAJHW6MGDCTv7nikFZbLTFwXZMroaTE9dAOYwkG9.54mvFsuO2Hsk21InO6ArArnMQKVT8!/b&bo=gAepAwAAAAADFx8!&rf=viewer_4)                            
@@ -118,6 +134,7 @@ Web服务器选用Apache
 ![avatar](http://m.qpic.cn/psc?/V54BUAbS1L5l5C3cWE180H8yAN3cZNSD/TmEUgtj9EK6.7V8ajmQrEEYku4UXq4x1b.pcYvuCE1YML*kHSFyDq3Np3Dp4fh1SnOt0ccI*Hko*4sSZreXUpNHNEUeEkMaHpPBlyToXhNE!/b&bo=gAepAwAAAAADFx8!&rf=viewer_4)            
 偏差：无            
 测试结果：在网络良好的情况下，数据库中修改了最新的备份信息，服务器端不再存在已经删除的sql文件           
-
+## 4.测试评估
+需求分析中的基本功能全部实现，但是对于用户的一些隐含的要求（如搜索功能等）未能完成，在管理大量数据时未免有些不便。受时间限制，工作也只能到此为止，但是开发过程中的问题是我们一定要牢牢记住的。
 
 
